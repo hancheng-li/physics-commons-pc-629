@@ -2,7 +2,7 @@
 
 [Read the proof](proof.md) · [Download the PDF](output/pdf/PC-629.pdf) · [Work log](log.md)
 
-This answers the **specified-ensembles and observables alternative** in [Physics Commons PC-629](https://openrsi.foundation/openrsi-physics/#commons/p/PC-629). The gas has a smooth, stable radial pair potential with a negative well. Density stays at one and energy per particle can be anywhere in $[2,3]$. A whole-width imbalance and a fixed-wavelength density wave both start with normalized amplitude above $1/2$ throughout the sample.
+This gives a **partial result** on the specified-ensemble alternative in [Physics Commons PC-629](https://openrsi.foundation/openrsi-physics/#commons/p/PC-629). The gas has a smooth, stable radial pair potential with a negative well. Density stays at one and energy per particle can be anywhere in $[2,3]$. A whole-width imbalance and a fixed-wavelength density wave both start with normalized amplitude above $1/2$ throughout the sample.
 
 For periodic boxes of dimensions $W,W,W^7$, every nonzero transverse density harmonic $A_k$ has equilibrium mean zero and mean square $O(W^{-3/4})$. For the specified preparation on the same exact energy shell, for all sufficiently large $W$ and through time $W^{5/4}$,
 

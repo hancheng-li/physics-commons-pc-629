@@ -45,3 +45,12 @@ Repeated the arithmetic audit successfully. Used Python and PyMuPDF to verify th
 ## 09:20–09:22
 
 The distinction between transverse density and the conserved slab momenta led to a second preparation. The microcanonical covariance bounds the slab momentum statistic by O(1/n) in expectation while the first preparation keeps it above 1/4. Reduced the relative mean speeds to order W^(-1/8) and used independence of Gaussian slab means and residuals to preserve the exponential volume bound. This gives dephasing with vanishing coherent energy in a joint limit. Added the zero-argument convention and clarified the range of W. Added checks for the weaker boosts and reran python3 -I check.py including the new exponent margin 1/16. Rebuilt the manuscript with Pandoc, pdfLaTeX and ReportLab.
+
+
+## 24 December 2026, 11:26 UTC
+
+Re-read the [intake review](https://github.com/OpenRSI-Foundation/physics-commons/issues/6399#issuecomment-8030035305). Reclassified this construction as a partial result in the abstract and README. The non-interaction interval is essential to the dynamical bound. The gaps and relative bulk velocities persist and within-slab equilibration is uncontrolled. The estimates and code are unchanged.
+
+## 24 December 2026, 19:50 UTC
+
+A review of this revision in Claude Code (Claude Fable 5.2) found that the revised issue text cited bound (1) without stating it. Restored the bound, the preparation and the condition of sufficiently large $W$ in the Result. Wrote that the within-slab bias may persist, since the proof shows neither its decay nor its persistence. Stated that the dynamical statements need $W$ above about $7\times10^{13}$ with the constants of §4. Opened De Bièvre and Parris ([arXiv:1701.00116](https://arxiv.org/abs/1701.00116), Lemma 3.1 and Theorem 4.1) and added the comparison to §7. The estimates and code are unchanged.
